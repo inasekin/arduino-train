@@ -1,0 +1,66 @@
+# PlatformIO
+.pio
+.pioenvs
+.piolibdeps
+.vscode/.browse.c_cpp.db*
+.vscode/c_cpp_properties.json
+.vscode/launch.json
+
+# IDE - JetBrains
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# IDE - VSCode
+.vscode/
+!.vscode/extensions.json
+
+# Build artifacts
+*.o
+*.a
+*.elf
+*.hex
+*.bin
+*.eep
+*.lss
+*.map
+
+# Debug files
+*.dSYM/
+*.su
+
+# OS Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*~
+
+# Temporary files
+*.swp
+*.swo
+*.tmp
+*.bak
+*.log
+
+# Python (if using any Python scripts)
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+
+# Dependencies
+lib/
+!lib/README
+
+# Test
+test/
+!test/README
